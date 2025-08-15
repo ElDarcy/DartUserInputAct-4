@@ -9,7 +9,7 @@ void main() {
   
   print("Enter your Subject:");
   String subject = stdin.readLineSync() ?? "";
-
+x
   print("Enter your Course:");
   String course = stdin.readLineSync() ?? "";
 
